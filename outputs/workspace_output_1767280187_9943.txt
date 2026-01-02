@@ -1,0 +1,20 @@
+            await ctx.replyWithMarkdown(`
+📧 *Langkah 2/2:*
+✅ Email: ${email}
+
+🔑 *Masukkan Password Facebook:*
+
+⚠️ Password akan dienkripsi dan disimpan dengan aman.
+
+Ketik \`/cancel\` untuk membatalkan.
+            `.trim());
+        } catch (error) {
+            await ctx.reply(`❌ ${error.message}`);
+        }
+    }
+
+    async processPassword(ctx, password) {
+        try {
+            const session = this.getUserSession(ctx.from.id);
+            
+            if (password.length

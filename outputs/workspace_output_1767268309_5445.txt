@@ -1,0 +1,12 @@
+total 72
+drwxr-xr-x 2 root root  4096 Jan  1 11:41 .
+drwxr-xr-x 4 root root  4096 Jan  1 11:42 ..
+-rw-r--r-- 1 root root 17608 Jan  1 11:39 browser.js
+-rw-r--r-- 1 root root 13092 Jan  1 11:35 database.js
+-rw-r--r-- 1 root root 21841 Jan  1 11:41 telegramBot.js
+-rw-r--r-- 1 root root  3318 Jan  1 11:39 utils.js
+---
+total 12
+drwxr-xr-x 2 root root 4096 Jan  1 11:34 .
+drwxr-xr-x 4 root root 4096 Jan  1 11:42 ..
+-rw-r--r-- 1 root root 1835 Jan  1 11:34 config.js

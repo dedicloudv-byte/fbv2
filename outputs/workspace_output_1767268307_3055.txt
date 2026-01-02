@@ -1,0 +1,21 @@
+.
+├── INSTALLATION_GUIDE.md
+├── README.md
+├── TROUBLESHOOTING.md
+├── USAGE_GUIDE.md
+├── outputs
+│   ├── workspace_output_1767268300_4410.txt
+│   └── workspace_output_1767268307_3055.txt
+├── package.json
+├── src
+│   ├── config
+│   │   └── config.js
+│   ├── index.js
+│   └── modules
+│       ├── browser.js
+│       ├── database.js
+│       ├── telegramBot.js
+│       └── utils.js
+└── todo.md
+
+5 directories, 14 files

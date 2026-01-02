@@ -1,0 +1,12 @@
+./INSTALLATION_GUIDE.md
+./README.md
+./TROUBLESHOOTING.md
+./USAGE_GUIDE.md
+./package.json
+./src/config/config.js
+./src/index.js
+./src/modules/browser.js
+./src/modules/database.js
+./src/modules/telegramBot.js
+./src/modules/utils.js
+./todo.md
