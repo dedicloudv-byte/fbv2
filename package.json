@@ -1,0 +1,22 @@
+{
+  "name": "termux-reporter",
+  "version": "1.0.0",
+  "description": "Node.js script for automated reporting in Termux using puppeteer-core and inquirer.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "puppeteer",
+    "termux",
+    "automation",
+    "inquirer"
+  ],
+  "author": "Jules",
+  "license": "ISC",
+  "dependencies": {
+    "inquirer": "^9.2.20",
+    "puppeteer-core": "^22.9.0"
+  }
+}
